@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The New KFC | Classic Flavor. Modern Standards.</title>
+  <meta name="description" content="A premium promotional relaunch website for The New KFC, built around modern standards, more balanced choices, transparent ingredients, and the original fried chicken heritage.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,850&family=Inter:wght@500;650;750;850;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="The New KFC home">
+      <span class="brand-mark">KFC</span>
+      <span>
+        <strong>The New KFC</strong>
+        <small>Classic Flavor. Modern Standards.</small>
+      </span>
+    </a>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a href="#problem">What Changed</a>
+      <a href="#menu">Menu</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#calculator">Nutrition</a>
+      <a href="#locator">Find Us</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+  </header>
+
+  <main id="home">
+    <section class="hero-section" aria-label="The New KFC launch">
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1800&q=84" alt="Crispy fried chicken served with a warm premium restaurant presentation">
+      </div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow">The recipe still has a secret. The standards do not.</p>
+        <h1>The Colonel Has Reinvented the Recipe for Today.</h1>
+        <p class="hero-text">The same legendary flavor, reimagined for a new generation with cleaner choices, fresher sides, balanced meals, and the fried chicken people still crave.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#menu">Explore the New Menu</a>
+          <a class="secondary-action" href="#calculator">Build Your Meal</a>
+        </div>
+      </div>
+      <div class="launch-strip" aria-label="Launch highlights">
+        <span><strong>Air-Crisp</strong> new preparation option</span>
+        <span><strong>Fresh sides</strong> beyond fries</span>
+        <span><strong>$8.99</strong> balanced meal target</span>
+      </div>
+    </section>
+
+    <section class="problem-section" id="problem">
+      <div class="section-heading reveal">
+        <p class="eyebrow">An honest reset</p>
+        <h2>We heard the concerns. Then we rebuilt the experience around them.</h2>
+        <p>KFC became famous because the chicken tasted unmistakable. But modern guests also want food that feels lighter, more transparent, and easier to fit into everyday life.</p>
+      </div>
+      <div class="concern-grid">
+        <article class="concern-card reveal">
+          <span>01</span>
+          <h3>Too greasy</h3>
+          <p>New cook standards focus on crisp texture, controlled oil absorption, and an Air-Crisp option for guests who want the crunch with a lighter finish.</p>
+        </article>
+        <article class="concern-card reveal">
+          <span>02</span>
+          <h3>Too processed</h3>
+          <p>Shorter ingredient lists, clearer sourcing notes, and real prep cues bring the kitchen closer to what customers expect from a modern restaurant.</p>
+        </article>
+        <article class="concern-card reveal">
+          <span>03</span>
+          <h3>Too unhealthy</h3>
+          <p>Grilled chicken, vegetable-forward bowls, low-sugar drinks, and fresh sides create meals that can be indulgent, balanced, or both.</p>
+        </article>
+        <article class="concern-card reveal">
+          <span>04</span>
+          <h3>Outdated image</h3>
+          <p>The new brand keeps the humor and heritage, then wraps it in cleaner design, warmer hospitality, and a menu built for today.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading center reveal">
+        <p class="eyebrow">Introducing the new menu</p>
+        <h2>Fried chicken stays at the center. Everything around it grows up.</h2>
+      </div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button type="button" class="active" data-category="signature">Signature Chicken</button>
+        <button type="button" data-category="bowls">Bowls</button>
+        <button type="button" data-category="wraps">Wraps</button>
+        <button type="button" data-category="sides">Sides</button>
+        <button type="button" data-category="drinks">Drinks</button>
+      </div>
+      <div class="menu-showcase" id="menuShowcase" aria-live="polite"></div>
+    </section>
+
+    <section class="ingredients-section" id="ingredients">
+      <div class="ingredient-visual reveal">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1400&q=82" alt="Fresh vegetables and balanced bowl ingredients arranged in vibrant colors">
+      </div>
+      <div class="ingredient-copy reveal">
+        <p class="eyebrow">Ingredient transparency</p>
+        <h2>Real ingredients, named out loud.</h2>
+        <p>Tap an ingredient to see how it supports the new standards. No mystery around the parts we can explain. The only mystery left is the famous blend of herbs and spices.</p>
+        <div class="ingredient-buttons" id="ingredientButtons"></div>
+        <article class="ingredient-detail" id="ingredientDetail"></article>
+      </div>
+    </section>
+
+    <section class="better-section" id="better">
+      <div class="section-heading center reveal">
+        <p class="eyebrow">Why it is better</p>
+        <h2>More modern choices without making dinner complicated.</h2>
+      </div>
+      <div class="better-grid">
+        <article class="better-card reveal">
+          <strong>Less processed</strong>
+          <p>Clearer recipes, recognizable sides, and simpler beverages make the menu feel less engineered.</p>
+        </article>
+        <article class="better-card reveal">
+          <strong>More balanced</strong>
+          <p>Choose fried, Air-Crisp, or grilled. Pair it with vegetables, corn salad, coleslaw, tea, or infused water.</p>
+        </article>
+        <article class="better-card reveal">
+          <strong>Still affordable</strong>
+          <p>Value meals stay approachable, with balanced combinations designed around family and student budgets.</p>
+        </article>
+        <article class="better-card reveal">
+          <strong>Same iconic flavor</strong>
+          <p>The unmistakable seasoning remains the emotional anchor. The format around it becomes more flexible.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="colonel-section" id="colonel">
+      <div class="colonel-card reveal">
+        <div class="colonel-portrait" aria-hidden="true">
+          <span class="glasses"></span>
+          <span class="bowtie"></span>
+        </div>
+        <div>
+          <p class="eyebrow">Meet the new Colonel</p>
+          <h2>"I did not retire the skillet. I gave it a fitness plan."</h2>
+          <p>The Colonel is back with the same white suit, a sharper sense of timing, and a menu that admits people have changed. He still believes dinner should be joyful, crispy, and seasoned with confidence. He also believes a side of roasted vegetables should not feel like a punishment.</p>
+          <p class="colonel-note">His promise: no lecture, no guilt, no sad salads. Just better choices standing proudly next to the bucket.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison-section" id="comparison">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Classic KFC to New KFC</p>
+        <h2>The comfort-food icon, upgraded visually and nutritionally.</h2>
+      </div>
+      <div class="comparison-grid">
+        <article class="comparison-card old reveal">
+          <span>Classic KFC</span>
+          <h3>Single-lane indulgence</h3>
+          <ul>
+            <li>Fried-first menu architecture</li>
+            <li>Limited lighter meal paths</li>
+            <li>Heavy sides and sugary drinks dominate</li>
+            <li>Brand experience built around speed</li>
+          </ul>
+        </article>
+        <article class="comparison-card new reveal">
+          <span>New KFC</span>
+          <h3>Choice without losing the crunch</h3>
+          <ul>
+            <li>Original Recipe, Air-Crisp, and grilled options</li>
+            <li>Bowls, wraps, vegetables, and protein-forward meals</li>
+            <li>Low-sugar drinks and fresher sides</li>
+            <li>Premium warmth with value pricing</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="calculator-section" id="calculator">
+      <div class="section-heading center reveal">
+        <p class="eyebrow">Interactive nutrition calculator</p>
+        <h2>Build the meal you actually want.</h2>
+      </div>
+      <div class="calculator-shell reveal">
+        <div class="meal-builder">
+          <label>
+            Main
+            <select id="mainSelect"></select>
+          </label>
+          <label>
+            Side
+            <select id="sideSelect"></select>
+          </label>
+          <label>
+            Drink
+            <select id="drinkSelect"></select>
+          </label>
+          <div class="builder-actions">
+            <button type="button" class="primary-action button-action" id="smartPick">Smart Pick</button>
+            <button type="button" class="secondary-action button-action" id="familyPick">Family Pick</button>
+          </div>
+        </div>
+        <div class="nutrition-card" id="nutritionCard"></div>
+      </div>
+    </section>
+
+    <section class="sustainability-section" id="sustainability">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Sustainability</p>
+        <h2>Better standards should reach beyond the tray.</h2>
+      </div>
+      <div class="sustainability-grid">
+        <article class="sustain-card reveal">
+          <span>Packaging</span>
+          <p>More recyclable fiber packaging, fewer single-use plastics, and cleaner in-store sorting cues.</p>
+        </article>
+        <article class="sustain-card reveal">
+          <span>Sourcing</span>
+          <p>Supplier standards focused on traceability, chicken quality, and produce freshness for new sides.</p>
+        </article>
+        <article class="sustain-card reveal">
+          <span>Waste</span>
+          <p>Smarter prep forecasting and menu components that cross-use ingredients without tasting repetitive.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials-section" id="testimonials">
+      <div class="section-heading center reveal">
+        <p class="eyebrow">First reactions</p>
+        <h2>People came back for the flavor. They stayed for the choices.</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card reveal">
+          <p>"I brought my kids because they wanted chicken. I got the Protein Power Bowl and did not feel like I was borrowing dinner from their plate."</p>
+          <strong>Monica R.</strong>
+          <span>Parent, former drive-thru skeptic</span>
+        </article>
+        <article class="testimonial-card reveal">
+          <p>"The Air-Crisp chicken still has that KFC flavor. It just feels cleaner, lighter, and easier to eat before practice."</p>
+          <strong>Jayden M.</strong>
+          <span>College student</span>
+        </article>
+        <article class="testimonial-card reveal">
+          <p>"I had not been in years. The new sides made it feel like a real dinner spot again, not just a nostalgia run."</p>
+          <strong>Priya S.</strong>
+          <span>Young professional</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="locator-section" id="locator">
+      <div class="locator-copy reveal">
+        <p class="eyebrow">Store locator mockup</p>
+        <h2>Find a new-era test kitchen near you.</h2>
+        <p>Enter a ZIP code to preview a launch-market style locator with refreshed store features.</p>
+        <form class="locator-form" id="locatorForm">
+          <label for="zipInput">ZIP code</label>
+          <div>
+            <input id="zipInput" name="zip" inputmode="numeric" maxlength="5" placeholder="90210">
+            <button type="submit" class="primary-action button-action">Search</button>
+          </div>
+        </form>
+      </div>
+      <div class="locator-results reveal" id="locatorResults"></div>
+    </section>
+  </main>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>
